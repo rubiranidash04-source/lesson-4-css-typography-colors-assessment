@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Lesson 4 CSS assessment demonstrating Google Fonts, rem typography, CSS variables, Hex and HSL colors, visual hierarchy and accessibility."
+    >
+
+    <title>Lesson 4 - Typography and Color Design System</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <div class="container">
+
+            <p class="eyebrow">
+                Lesson 4 Assessment
+            </p>
+
+            <h1>
+                Typography &amp; Color Design System
+            </h1>
+
+            <p class="subtitle">
+                Google Fonts • Design Tokens • Visual Hierarchy • Accessible Color
+            </p>
+
+            <nav aria-label="Primary Navigation">
+
+                <a href="#typography">
+                    Typography
+                </a>
+
+                <a href="#colors">
+                    Colors
+                </a>
+
+                <a href="#system">
+                    Design System
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <div class="container hero-grid">
+
+                <div>
+
+                    <p class="section-label">
+                        Readable by Design
+                    </p>
+
+                    <h2>
+                        A clear visual hierarchy makes content easier to understand.
+                    </h2>
+
+                    <p class="hero-text">
+                        This page demonstrates scalable typography, reusable CSS
+                        variables, Hex and HSL color values, and accessible
+                        contrast choices.
+                    </p>
+
+                    <div class="button-group">
+
+                        <a
+                            href="#system"
+                            class="button button-primary"
+                        >
+                            Explore System
+                        </a>
+
+                        <a
+                            href="#colors"
+                            class="button button-secondary"
+                        >
+                            View Colors
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <aside class="hero-card">
+
+                    <span class="metric">
+                        REM
+                    </span>
+
+                    <strong>
+                        Scalable Typography
+                    </strong>
+
+                    <p>
+                        Reusable typography and spacing tokens make the stylesheet
+                        easier to maintain.
+                    </p>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+
+        <!-- Typography Section -->
+        <section
+            id="typography"
+            class="section container"
+        >
+
+            <div class="section-heading">
+
+                <p class="section-label">
+                    Exercise 1
+                </p>
+
+                <h2>
+                    Typography System
+                </h2>
+
+                <p>
+                    Google Fonts and rem-based typography create a consistent
+                    reading experience.
+                </p>
+
+            </div>
+
+
+            <div class="type-demo">
+
+                <article>
+
+                    <p class="type-kicker">
+                        Display Typography
+                    </p>
+
+                    <h3 class="display-text">
+                        Strong headlines create hierarchy.
+                    </h3>
+
+                    <p class="lead-text">
+                        A larger lead paragraph introduces the main message
+                        before supporting details.
+                    </p>
+
+                    <p>
+                        Body text uses a comfortable line height and readable
+                        size. Supporting text is visually quieter while remaining
+                        accessible and easy to scan.
+                    </p>
+
+                </article>
+
+
+                <article class="quote-card">
+
+                    <p class="quote">
+                        "Good design communicates before the reader has to think about it."
+                    </p>
+
+                    <p class="quote-author">
+                        — Design Principle
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Colors Section -->
+        <section
+            id="colors"
+            class="section section-muted"
+        >
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="section-label">
+                        Exercise 3
+                    </p>
+
+                    <h2>
+                        Accessible Color System
+                    </h2>
+
+                    <p>
+                        Hex and HSL values are used through reusable design tokens.
+                    </p>
+
+                </div>
+
+
+                <div class="color-grid">
+
+                    <article class="color-card color-primary">
+
+                        <span>
+                            Primary
+                        </span>
+
+                        <strong>
+                            #17365D
+                        </strong>
+
+                        <small>
+                            Hex
+                        </small>
+
+                    </article>
+
+
+                    <article class="color-card color-accent">
+
+                        <span>
+                            Accent
+                        </span>
+
+                        <strong>
+                            hsl(38, 92%, 50%)
+                        </strong>
+
+                        <small>
+                            HSL
+                        </small>
+
+                    </article>
+
+
+                    <article class="color-card color-success">
+
+                        <span>
+                            Success
+                        </span>
+
+                        <strong>
+                            #166534
+                        </strong>
+
+                        <small>
+                            Hex
+                        </small>
+
+                    </article>
+
+
+                    <article class="color-card color-surface">
+
+                        <span>
+                            Surface
+                        </span>
+
+                        <strong>
+                            hsl(210, 40%, 98%)
+                        </strong>
+
+                        <small>
+                            HSL
+                        </small>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Design System Section -->
+        <section
+            id="system"
+            class="section container"
+        >
+
+            <div class="section-heading">
+
+                <p class="section-label">
+                    Exercise 2
+                </p>
+
+                <h2>
+                    Reusable Design Tokens
+                </h2>
+
+                <p>
+                    CSS custom properties centralize colors, typography and spacing.
+                </p>
+
+            </div>
+
+
+            <div class="system-grid">
+
+                <article class="system-card">
+
+                    <span class="icon">
+                        T
+                    </span>
+
+                    <h3>
+                        Typography Tokens
+                    </h3>
+
+                    <p>
+                        Font families and scalable sizes are stored as reusable
+                        variables.
+                    </p>
+
+                </article>
+
+
+                <article class="system-card">
+
+                    <span class="icon">
+                        C
+                    </span>
+
+                    <h3>
+                        Color Tokens
+                    </h3>
+
+                    <p>
+                        Primary, accent, text and surface colors are defined
+                        once and reused.
+                    </p>
+
+                </article>
+
+
+                <article class="system-card">
+
+                    <span class="icon">
+                        S
+                    </span>
+
+                    <h3>
+                        Spacing Tokens
+                    </h3>
+
+                    <p>
+                        Consistent rem-based spacing supports predictable
+                        page rhythm.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Accessibility Section -->
+        <section class="section container accessibility-note">
+
+            <div>
+
+                <p class="section-label">
+                    Accessibility
+                </p>
+
+                <h2>
+                    Contrast and readability come first.
+                </h2>
+
+                <p>
+                    Text and background combinations are selected for strong
+                    readability. Focus styles are visible, body text is sized
+                    in rem, and visual hierarchy distinguishes headings,
+                    lead text, body text and supporting information.
+                </p>
+
+            </div>
+
+
+            <div class="contrast-badge">
+
+                <span>
+                    WCAG
+                </span>
+
+                <strong>
+                    Contrast
+                </strong>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <p>
+                © 2026 Lesson 4 CSS Typography &amp; Colors Assessment
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
